@@ -1,0 +1,1 @@
+* [Entwicklerdokumentation](https://dschweie.github.io/TournamentManager/)
