@@ -1,1 +1,1 @@
-* [Entwicklerdokumentation](https://dschweie.github.io/TournamentManager/)
+* [Dokumentation](https://dschweie.github.io/TournamentManager/)
